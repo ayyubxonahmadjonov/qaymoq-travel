@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="uz">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="robots" content="noindex, nofollow" />
+  <meta name="theme-color" content="#121412" />
+  <title>QAYMOQ admin</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <script type="module" src="/src/admin/main.ts"></script>
+</head>
+<body class="adm">
+  <div id="app" class="adm-app"><p class="adm-boot">Yuklanmoqda…</p></div>
+  <div id="busy" class="adm-busy" hidden><div class="adm-busy__box"><span class="adm-spin"></span><p id="busy-text">Saqlanmoqda…</p></div></div>
+  <div id="toast" class="adm-toast" role="status" aria-live="polite"></div>
+  <dialog id="confirm" class="adm-dlg">
+    <form method="dialog">
+      <p id="confirm-text"></p>
+      <div class="adm-dlg__btns">
+        <button class="abtn abtn--ghost" value="no">Bekor qilish</button>
+        <button class="abtn abtn--danger" value="yes" id="confirm-yes">Ha, o'chirish</button>
+      </div>
+    </form>
+  </dialog>
+  <dialog id="preview" class="adm-preview">
+    <div class="adm-preview__bar"><b>Ko'rib chiqish</b><span>Saytda shunday ko'rinadi</span><button type="button" class="abtn abtn--ghost abtn--sm" data-close>Yopish</button></div>
+    <div class="adm-preview__body" id="preview-body"></div>
+  </dialog>
+</body>
+</html>

@@ -1,0 +1,195 @@
+{
+  "updatedAt": "2026-12-22T12:00:00.000Z",
+  "tours": [
+    {
+      "id": "qishki-lashkarak-2026-12-27",
+      "status": "active",
+      "title": "Qishki Lashkarak",
+      "destination": "Lashkarak",
+      "date": "2026-12-27",
+      "endDate": "",
+      "price": 169000,
+      "short": "Qishki tog' havosi, qorli yo'laklar va do'stlar davrasida mevali choy.",
+      "description": "Toshkentdan tog'larga bir kunlik sayohat.\n\nSoat 06:30 da «O'zbekiston» mehmonxonasi oldidan jo'naymiz va taxminan 20:00 da Toshkentga qaytamiz. Narxga transport, 2 ta tajribali gid, o'yinlar, mevali choy va qahva kiradi.\n\nJoy band qilish va savollar uchun Telegram orqali adminga yozing.",
+      "includes": [
+        "Transport",
+        "2 ta tajribali gid",
+        "O'yinlar",
+        "Mevali choy",
+        "Qahva"
+      ],
+      "meetingPoint": "«O'zbekiston» mehmonxonasi",
+      "meetingTime": "06:30",
+      "returnTime": "~20:00",
+      "difficulty": "oson",
+      "seatsLeft": null,
+      "cover": "",
+      "gallery": [],
+      "ru": {
+        "title": "Зимний Лашкарак",
+        "short": "Зимний горный воздух, заснеженные тропы и фруктовый чай в кругу друзей.",
+        "description": "Однодневная поездка из Ташкента в горы.\n\nВыезжаем в 06:30 от гостиницы «Узбекистан» и возвращаемся в Ташкент примерно в 20:00. В стоимость входят транспорт, 2 опытных гида, игры, фруктовый чай и кофе.\n\nДля бронирования и вопросов напишите администратору в Telegram.",
+        "includes": [
+          "Транспорт",
+          "2 опытных гида",
+          "Игры",
+          "Фруктовый чай",
+          "Кофе"
+        ],
+        "meetingPoint": "гостиница «Узбекистан»"
+      }
+    },
+    {
+      "id": "paltau-2027-01-03",
+      "status": "active",
+      "title": "Paltau cho'qqisi",
+      "destination": "Paltau",
+      "date": "2027-01-03",
+      "endDate": "",
+      "price": 289000,
+      "short": "Cho'qqiga chiqish va tog' manzaralari — sarguzasht izlovchilar uchun.",
+      "description": "Toshkentdan tog'larga bir kunlik sayohat.\n\nSoat 06:30 da «O'zbekiston» mehmonxonasi oldidan jo'naymiz va taxminan 20:00 da Toshkentga qaytamiz. Narxga transport, 2 ta tajribali gid, o'yinlar, mevali choy va qahva kiradi.\n\nJoy band qilish va savollar uchun Telegram orqali adminga yozing.",
+      "includes": [
+        "Transport",
+        "2 ta tajribali gid",
+        "O'yinlar",
+        "Mevali choy",
+        "Qahva"
+      ],
+      "meetingPoint": "«O'zbekiston» mehmonxonasi",
+      "meetingTime": "06:30",
+      "returnTime": "~20:00",
+      "difficulty": "orta",
+      "seatsLeft": null,
+      "cover": "",
+      "gallery": [],
+      "ru": {
+        "title": "Пик Палтау",
+        "short": "Восхождение на вершину и горные панорамы — для любителей приключений.",
+        "description": "Однодневная поездка из Ташкента в горы.\n\nВыезжаем в 06:30 от гостиницы «Узбекистан» и возвращаемся в Ташкент примерно в 20:00. В стоимость входят транспорт, 2 опытных гида, игры, фруктовый чай и кофе.\n\nДля бронирования и вопросов напишите администратору в Telegram.",
+        "includes": [
+          "Транспорт",
+          "2 опытных гида",
+          "Игры",
+          "Фруктовый чай",
+          "Кофе"
+        ],
+        "meetingPoint": "гостиница «Узбекистан»"
+      }
+    },
+    {
+      "id": "ispay-2027-01-10",
+      "status": "active",
+      "title": "Ispay sharsharasi",
+      "destination": "Ispay",
+      "date": "2027-01-10",
+      "endDate": "",
+      "price": 250000,
+      "short": "Tog' yo'laklari bo'ylab sharshara tomon piyoda sayr.",
+      "description": "Toshkentdan tog'larga bir kunlik sayohat.\n\nSoat 06:30 da «O'zbekiston» mehmonxonasi oldidan jo'naymiz va taxminan 20:00 da Toshkentga qaytamiz. Narxga transport, 2 ta tajribali gid, o'yinlar, mevali choy va qahva kiradi.\n\nJoy band qilish va savollar uchun Telegram orqali adminga yozing.",
+      "includes": [
+        "Transport",
+        "2 ta tajribali gid",
+        "O'yinlar",
+        "Mevali choy",
+        "Qahva"
+      ],
+      "meetingPoint": "«O'zbekiston» mehmonxonasi",
+      "meetingTime": "06:30",
+      "returnTime": "~20:00",
+      "difficulty": "orta",
+      "seatsLeft": null,
+      "cover": "",
+      "gallery": [],
+      "ru": {
+        "title": "Водопад Испай",
+        "short": "Пешая прогулка по горным тропам к водопаду.",
+        "description": "Однодневная поездка из Ташкента в горы.\n\nВыезжаем в 06:30 от гостиницы «Узбекистан» и возвращаемся в Ташкент примерно в 20:00. В стоимость входят транспорт, 2 опытных гида, игры, фруктовый чай и кофе.\n\nДля бронирования и вопросов напишите администратору в Telegram.",
+        "includes": [
+          "Транспорт",
+          "2 опытных гида",
+          "Игры",
+          "Фруктовый чай",
+          "Кофе"
+        ],
+        "meetingPoint": "гостиница «Узбекистан»"
+      }
+    },
+    {
+      "id": "lashkarak-2027-01-17",
+      "status": "active",
+      "title": "Lashkarak",
+      "destination": "Lashkarak",
+      "date": "2027-01-17",
+      "endDate": "",
+      "price": 222000,
+      "short": "Toshkentga yaqin, chiroyli tog' yo'nalishi — dam olish kuni uchun ajoyib tanlov.",
+      "description": "Toshkentdan tog'larga bir kunlik sayohat.\n\nSoat 06:30 da «O'zbekiston» mehmonxonasi oldidan jo'naymiz va taxminan 20:00 da Toshkentga qaytamiz. Narxga transport, 2 ta tajribali gid, o'yinlar, mevali choy va qahva kiradi.\n\nJoy band qilish va savollar uchun Telegram orqali adminga yozing.",
+      "includes": [
+        "Transport",
+        "2 ta tajribali gid",
+        "O'yinlar",
+        "Mevali choy",
+        "Qahva"
+      ],
+      "meetingPoint": "«O'zbekiston» mehmonxonasi",
+      "meetingTime": "06:30",
+      "returnTime": "~20:00",
+      "difficulty": "oson",
+      "seatsLeft": null,
+      "cover": "",
+      "gallery": [],
+      "ru": {
+        "title": "Лашкарак",
+        "short": "Красивое горное направление недалеко от Ташкента — отличный выбор на выходной.",
+        "description": "Однодневная поездка из Ташкента в горы.\n\nВыезжаем в 06:30 от гостиницы «Узбекистан» и возвращаемся в Ташкент примерно в 20:00. В стоимость входят транспорт, 2 опытных гида, игры, фруктовый чай и кофе.\n\nДля бронирования и вопросов напишите администратору в Telegram.",
+        "includes": [
+          "Транспорт",
+          "2 опытных гида",
+          "Игры",
+          "Фруктовый чай",
+          "Кофе"
+        ],
+        "meetingPoint": "гостиница «Узбекистан»"
+      }
+    },
+    {
+      "id": "arashan-2027-01-24",
+      "status": "active",
+      "title": "Arashan vodiysi",
+      "destination": "Arashan",
+      "date": "2027-01-24",
+      "endDate": "",
+      "price": 777000,
+      "short": "Arashan vodiysiga sayohat. Tafsilotlarni admindan so'rang.",
+      "description": "Toshkentdan tog'larga bir kunlik sayohat.\n\nSoat 06:30 da «O'zbekiston» mehmonxonasi oldidan jo'naymiz va taxminan 20:00 da Toshkentga qaytamiz. Narxga transport, 2 ta tajribali gid, o'yinlar, mevali choy va qahva kiradi.\n\nJoy band qilish va savollar uchun Telegram orqali adminga yozing.",
+      "includes": [
+        "Transport",
+        "2 ta tajribali gid",
+        "O'yinlar",
+        "Mevali choy",
+        "Qahva"
+      ],
+      "meetingPoint": "«O'zbekiston» mehmonxonasi",
+      "meetingTime": "06:30",
+      "returnTime": "~20:00",
+      "difficulty": "orta",
+      "seatsLeft": null,
+      "cover": "",
+      "gallery": [],
+      "ru": {
+        "title": "Долина Арашан",
+        "short": "Поездка в долину Арашан. Подробности уточняйте у администратора.",
+        "description": "Однодневная поездка из Ташкента в горы.\n\nВыезжаем в 06:30 от гостиницы «Узбекистан» и возвращаемся в Ташкент примерно в 20:00. В стоимость входят транспорт, 2 опытных гида, игры, фруктовый чай и кофе.\n\nДля бронирования и вопросов напишите администратору в Telegram.",
+        "includes": [
+          "Транспорт",
+          "2 опытных гида",
+          "Игры",
+          "Фруктовый чай",
+          "Кофе"
+        ],
+        "meetingPoint": "гостиница «Узбекистан»"
+      }
+    }
+  ]
+}
