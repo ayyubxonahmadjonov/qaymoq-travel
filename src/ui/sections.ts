@@ -172,8 +172,11 @@ export function initSteps() {
 // ---------- Includes, reviews block, contact cards ----------
 export function initReveals() {
   revealBatch('.incl__grid li', { y: 50, rotate: 3 });
-  revealBatch('.about__abroad, .day__head, .rv-empty, .qa', { y: 40 });
-  revealBatch('.cc', { y: 60 });
+  revealBatch('.about__abroad, .day__head', { y: 40 });
+  // Key content (reviews link, FAQ, contacts) only slides in: it never depends on a
+  // scroll trigger firing to become visible.
+  revealBatch('.rv-empty, .qa', { y: 40, opacity: 1 });
+  revealBatch('.cc', { y: 60, opacity: 1 });
   if (reduced) return;
   gsap.from('.ftr__word span', {
     yPercent: 60,

@@ -73,7 +73,7 @@ const RU_STATIC: Record<string, string> = {
   'how.4': 'Наслаждайтесь горами',
   'how.4t': 'Прогулка с гидами, игры, фруктовый чай и кофе. Вечером, около 20:00, возвращаемся в Ташкент.',
   'reviews.kicker': 'Отзывы клиентов',
-  'reviews.title': 'Что говорят путешественники',
+  'reviews.title': 'Что о нас говорят',
   'reviews.emptyTitle': 'Впечатления — в Instagram',
   'reviews.emptyText': 'Отзывы и впечатления наших путешественников — в разделе «Mijozlar» в нашем Instagram.',
   'reviews.emptyBtn': 'Открыть раздел «Mijozlar»',

@@ -35,5 +35,5 @@ export function renderReviews() {
     })
     .join('')}</div>
   <a class="link-arrow rv-more" href="${CONTACTS.instagramReviews}" target="_blank" rel="noopener">${e(more)}${icon('arrowUpRight', 'ico', 18)}</a>`;
-  revealBatch([...host.querySelectorAll<HTMLElement>('.reveal')], { y: 50 });
+  revealBatch([...host.querySelectorAll<HTMLElement>('.reveal')], { y: 50, opacity: 1 });
 }
